@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.idea/
+build/
+install/
+log/
+.env
